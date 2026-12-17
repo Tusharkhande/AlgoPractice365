@@ -98,13 +98,11 @@ public class FruitIntoBaskets904 {
         for(int j = 0; j< arr.length; j++){
             map.put(arr[j], map.getOrDefault(arr[j], 0)+1);
             if (map.size()>2){
-                if(map.size()>2){
-                    map.put(arr[i], map.get(arr[i]) -1);
-                    if (map.get(arr[i]) == 0){
-                        map.remove(arr[i]);
-                    }
-                    i++;
+                map.put(arr[i], map.get(arr[i]) -1);
+                if (map.get(arr[i]) == 0){
+                    map.remove(arr[i]);
                 }
+                i++;
             }
             if (map.size() <= 2){
                 max = Math.max(max, j-i+1);
